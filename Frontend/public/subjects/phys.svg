@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="380" viewBox="0 0 300 380" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="300" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2a101d"/>
+      <stop offset="100%" stop-color="#050a18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="300" height="380" rx="18" fill="url(#bg)"/>
+  <rect width="300" height="380" rx="18" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="297" height="377" rx="16.5" stroke="#fb7185" stroke-opacity="0.35"/>
+  <rect x="24" y="24" width="46" height="46" rx="12" fill="#fb7185" fill-opacity="0.16" stroke="#fda4af" stroke-opacity="0.45"/>
+  <path d="M49 36l-9 12h7l-2 10 10-12h-7l1-10z" stroke="#fda4af" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="182" y="28" width="94" height="24" rx="12" fill="#fb7185" fill-opacity="0.15" stroke="#fb7185" stroke-opacity="0.35"/>
+  <text x="229" y="44" text-anchor="middle" fill="#fda4af" font-family="system-ui,-apple-system,sans-serif" font-size="10.5" font-weight="700">DEMO LIBRARY</text>
+  <text x="24" y="114" fill="#64748b" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.08em">PHYS-210</text>
+  <text x="24" y="146" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">Classical</text>
+  <text x="24" y="174" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">Mechanics &amp; Thermo</text>
+  <text x="24" y="206" fill="#94a3b8" font-family="system-ui,-apple-system,sans-serif" font-size="13">Natural Sciences</text>
+  <line x1="24" y1="244" x2="276" y2="244" stroke="#1e293b"/>
+  <text x="24" y="274" fill="#cbd5e1" font-family="system-ui,-apple-system,sans-serif" font-size="13">• 3 Sample Model Papers</text>
+  <text x="24" y="300" fill="#fda4af" font-family="system-ui,-apple-system,sans-serif" font-size="13">✓ 30 Sample Questions</text>
+  <rect x="24" y="324" width="252" height="34" rx="10" fill="#2563eb"/>
+  <text x="150" y="346" text-anchor="middle" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="600">Select to Explore →</text>
+</svg>

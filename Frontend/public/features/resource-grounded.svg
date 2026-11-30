@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="440" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081d33"/>
+      <stop offset="100%" stop-color="#070d1f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="440" height="440" rx="28" fill="url(#bg)"/>
+  <rect width="440" height="440" rx="28" fill="url(#glow)"/>
+  <rect x="2" y="2" width="436" height="436" rx="26" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="34" y="34" width="68" height="68" rx="18" fill="#38bdf8" fill-opacity="0.18" stroke="#7dd3fc" stroke-opacity="0.45"/>
+  <path d="M56 50h16l12 12v24H56V50z" stroke="#7dd3fc" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M61 73l5 5 11-11" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="34" y="132" width="166" height="28" rx="14" fill="#38bdf8" fill-opacity="0.18"/>
+  <text x="50" y="151" fill="#7dd3fc" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">ZERO HALLUCINATIONS</text>
+  <text x="34" y="210" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700">100% Resource</text>
+  <text x="34" y="246" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700">Grounded</text>
+  <text x="34" y="294" fill="#cbd5e1" font-family="system-ui,-apple-system,sans-serif" font-size="17">Every question cites exact</text>
+  <text x="34" y="320" fill="#cbd5e1" font-family="system-ui,-apple-system,sans-serif" font-size="17">source PDFs &amp; page numbers</text>
+  <line x1="34" y1="364" x2="406" y2="364" stroke="#38bdf8" stroke-opacity="0.25"/>
+  <text x="34" y="396" fill="#7dd3fc" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="600">Page-level citations →</text>
+</svg>

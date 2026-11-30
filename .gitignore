@@ -1,0 +1,11 @@
+# Private environment settings; commit only sanitized examples.
+.env
+.env.*
+!.env.example
+*.db
+/.claude/settings.local.json
+**/.pytest_cache/
+
+# Local document generation and preview files.
+/tmp/neurolearn-report/
+temp_push/

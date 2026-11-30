@@ -1,0 +1,255 @@
+/*
+ * NeuroLearn homepage visual polish.
+ * Scoped to this page only.
+ *
+ * Original images, shaders, motion transforms
+ * and component geometry remain untouched.
+ */
+
+.neuro-home {
+    --nh-bg: #020617;
+    --nh-surface: #0f192c;
+    --nh-surface-soft: rgba(15, 25, 44, .84);
+    --nh-line: rgba(148, 163, 184, .16);
+    --nh-line-hover: rgba(125, 165, 232, .31);
+    --nh-secondary: #a8b7cf;
+    --nh-tertiary: #91a3be;
+    --nh-ease: cubic-bezier(.22, 1, .36, 1);
+
+    color: #f1f5f9;
+    background-color: var(--nh-bg);
+}
+
+/* ===================================
+   SECTION BACKGROUND CONSISTENCY
+=================================== */
+
+.neuro-home>section:not(#home) {
+    border-color: rgba(125, 150, 190, .11);
+}
+
+.neuro-home #features,
+.neuro-home #pricing,
+.neuro-home #preview,
+.neuro-home #categories,
+.neuro-home #faq {
+    background-color: transparent;
+
+    background-image: linear-gradient(180deg,
+            rgba(13, 24, 45, .10) 0%,
+            rgba(20, 36, 67, .13) 50%,
+            rgba(13, 24, 45, .10) 100%);
+}
+
+.neuro-home #pricing,
+.neuro-home #categories {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+.neuro-home #home {
+    border-color: rgba(125, 150, 190, .12);
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+.neuro-home>footer {
+    background: linear-gradient(180deg,
+            rgba(13, 23, 43, .84),
+            rgba(2, 6, 23, .94));
+
+    border-color: var(--nh-line);
+}
+
+/* ===================================
+   TYPOGRAPHY
+=================================== */
+
+.neuro-home h1,
+.neuro-home h2,
+.neuro-home h3,
+.neuro-home h4 {
+    letter-spacing: -.025em;
+}
+
+.neuro-home .text-slate-400 {
+    color: var(--nh-secondary);
+}
+
+.neuro-home .text-slate-500 {
+    color: var(--nh-tertiary);
+}
+
+.neuro-home .text-slate-300 {
+    color: #d1dded;
+}
+
+/* ===================================
+   CARD BORDERS AND SURFACES
+=================================== */
+
+.neuro-home #preview [class*="border-slate-800"][class*="rounded-xl"],
+
+.neuro-home #preview [class*="border-slate-800"][class*="rounded-2xl"],
+
+.neuro-home #categories [class*="border-slate-800"][class*="rounded-2xl"],
+
+.neuro-home #faq [class*="border-slate-800"][class*="rounded-2xl"] {
+    border-color: var(--nh-line);
+
+    box-shadow: 0 8px 28px rgba(0, 5, 18, .12);
+
+    transition:
+        border-color 260ms var(--nh-ease),
+        box-shadow 260ms var(--nh-ease),
+        background-color 260ms var(--nh-ease);
+}
+
+/* Card hover effects */
+
+.neuro-home #preview [class*="border-slate-800"][class*="rounded-xl"]:hover,
+
+.neuro-home #categories [class*="border-slate-800"][class*="rounded-2xl"]:hover,
+
+.neuro-home #faq [class*="border-slate-800"][class*="rounded-2xl"]:hover {
+    border-color: var(--nh-line-hover);
+
+    box-shadow: 0 12px 30px rgba(0, 5, 18, .18);
+}
+
+/* Consistent card backgrounds */
+
+.neuro-home #preview [class*="bg-slate-900"][class*="rounded-xl"],
+
+.neuro-home #categories [class*="bg-slate-900"][class*="rounded-2xl"],
+
+.neuro-home #faq [class*="bg-slate-900"][class*="rounded-2xl"] {
+    background-color: var(--nh-surface-soft);
+}
+
+/* ===================================
+   DASHBOARD PREVIEW
+=================================== */
+
+.neuro-home #preview [class*="border-indigo-500"][class*="rounded-2xl"] {
+    border-color: rgba(129, 140, 248, .24);
+
+    box-shadow: 0 18px 44px rgba(2, 6, 23, .28);
+}
+
+.neuro-home #preview aside {
+    border-color: var(--nh-line);
+}
+
+/* ===================================
+   SUBJECT LIBRARY
+=================================== */
+
+.neuro-home #categories [class*="bg-slate-900"][class*="border-slate-800"] {
+    border-color: var(--nh-line);
+}
+
+/* ===================================
+   BUTTONS AND LINKS
+=================================== */
+
+.neuro-home button,
+.neuro-home a {
+    transition-duration: 250ms;
+    transition-timing-function: var(--nh-ease);
+}
+
+/* Accessible focus states */
+
+.neuro-home button:focus-visible,
+.neuro-home a:focus-visible,
+.neuro-home select:focus-visible,
+.neuro-home input:focus-visible {
+    outline: 2px solid rgba(125, 211, 252, .85);
+    outline-offset: 3px;
+}
+
+/* Primary gradient buttons */
+
+.neuro-home button[class*="bg-gradient-to-r"],
+.neuro-home a[class*="bg-gradient-to-r"] {
+    box-shadow: 0 7px 22px rgba(42, 91, 207, .17);
+}
+
+.neuro-home button[class*="bg-gradient-to-r"]:hover,
+.neuro-home a[class*="bg-gradient-to-r"]:hover {
+    box-shadow: 0 9px 28px rgba(42, 91, 207, .23);
+}
+
+/* Secondary outlined buttons */
+
+.neuro-home button[class*="border-slate"],
+.neuro-home a[class*="border-slate"] {
+    border-color: rgba(148, 163, 184, .22);
+}
+
+.neuro-home button[class*="border-slate"]:hover,
+.neuro-home a[class*="border-slate"]:hover {
+    border-color: var(--nh-line-hover);
+}
+
+/* ===================================
+   FORM CONTROLS
+=================================== */
+
+.neuro-home input,
+.neuro-home select,
+.neuro-home textarea {
+    transition:
+        border-color 250ms var(--nh-ease),
+        box-shadow 250ms var(--nh-ease),
+        background-color 250ms var(--nh-ease);
+}
+
+/* ===================================
+   PRICING CARDS
+=================================== */
+
+/*
+ * Preserve ReflectiveCard tilt, glare,
+ * shimmer, shader effects and animations.
+ */
+
+.neuro-home #pricing .text-sky-400,
+.neuro-home #pricing .text-indigo-300 {
+    text-shadow: 0 0 16px rgba(99, 155, 240, .055);
+}
+
+.neuro-home #pricing [class*="border-slate-700"] {
+    border-color: rgba(148, 163, 184, .19);
+}
+
+/* ===================================
+   BOTTOM CALL TO ACTION
+=================================== */
+
+.neuro-home>section[class*="from-indigo-950"] {
+    background-image: linear-gradient(105deg,
+            rgba(39, 46, 104, .26),
+            rgba(15, 26, 50, .22) 52%,
+            rgba(38, 30, 87, .24));
+
+    border-color: rgba(125, 150, 190, .12);
+}
+
+/* ===================================
+   ACCESSIBILITY
+=================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .neuro-home button,
+    .neuro-home a,
+    .neuro-home input,
+    .neuro-home select,
+    .neuro-home textarea {
+        transition-duration: .01ms;
+    }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="440" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08242a"/>
+      <stop offset="100%" stop-color="#070d1f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="440" height="440" rx="28" fill="url(#bg)"/>
+  <rect width="440" height="440" rx="28" fill="url(#glow)"/>
+  <rect x="2" y="2" width="436" height="436" rx="26" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="34" y="34" width="68" height="68" rx="18" fill="#2dd4bf" fill-opacity="0.16" stroke="#5eead4" stroke-opacity="0.45"/>
+  <path d="M52 78l10-12 9 7 13-17" stroke="#5eead4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="34" y="132" width="162" height="28" rx="14" fill="#2dd4bf" fill-opacity="0.18"/>
+  <text x="50" y="151" fill="#5eead4" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">RETENTION ENGINE</text>
+  <text x="34" y="210" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700">Smart Revision</text>
+  <text x="34" y="246" fill="#ffffff" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700">Scheduling</text>
+  <text x="34" y="294" fill="#cbd5e1" font-family="system-ui,-apple-system,sans-serif" font-size="17">Predicts memory decay and</text>
+  <text x="34" y="320" fill="#cbd5e1" font-family="system-ui,-apple-system,sans-serif" font-size="17">queues timely topic reviews</text>
+  <line x1="34" y1="364" x2="406" y2="364" stroke="#2dd4bf" stroke-opacity="0.25"/>
+  <text x="34" y="396" fill="#5eead4" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="600">Retention forecasting →</text>
+</svg>
